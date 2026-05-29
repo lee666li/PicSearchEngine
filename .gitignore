@@ -1,0 +1,26 @@
+# CMake 构建目录
+build/
+cmake-build-*/
+
+# CMake 生成文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# C++ 编译产物
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# 本项目生成的可执行文件
+MiniImageSearch
+
+# 编辑器和系统文件
+.vscode/
+.idea/
+.DS_Store
